@@ -1,2 +1,3 @@
-* Cleanup when interrupted
-* Simplify names
+* Rewrite README
+* Describe bundles
+
