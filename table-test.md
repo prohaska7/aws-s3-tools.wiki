@@ -15,3 +15,7 @@ this is a | test
 A | B
 -- | --
 this is a | test
+
+A | B
+--- | ---
+this is a | test
