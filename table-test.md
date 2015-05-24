@@ -7,3 +7,7 @@ First Header  | Second Header
 ------------- | -------------
 Content Cell  | Content Cell
 Content Cell  | Content Cell
+
+A | B
+- | -
+this is a | test
